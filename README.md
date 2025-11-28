@@ -55,3 +55,10 @@ MONGODB_URI="mongodb+srv://<user>:<password>@clustername.mongodb.net/database_na
 # Port on which the Express server will run.
 PORT=3000
 ```
+
+## 🎓 Authors
+
+- Beatriz Hespanhol
+- Kenlly Mosquera
+- Andres Castellanos
+
